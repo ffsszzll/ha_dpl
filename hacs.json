@@ -1,0 +1,6 @@
+{
+  "name": "ha_dpl",
+  "render_readme": true,
+  "content_in_root": true,
+  "homeassistant": "2025.1.0"
+}
