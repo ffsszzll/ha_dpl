@@ -6,7 +6,13 @@
 - 前端是 DPL 2.0 卡片（960×562 逻辑分辨率），不是完整 Lovelace
 - 组件自带 HTTP 端点，作为「自定义技能」的 WebService（一个域名就够用）
 
-![架构](https://raw.githubusercontent.com/ffsszzll/ha_dpl/main/docs/architecture.png)
+## 效果
+
+![小度在家 7 寸屏上的家庭看板](docs/panel.jpg)
+
+> 小度在家 NV5001（7 寸屏）上的实拍：三列布局 —— 客厅 / 主卧整列，门厅与书房上下叠在第三列；温湿度、PM2.5 用深黄标签，设备开着时状态文字变红，点按钮直接控 HA 里的设备。
+
+![架构](docs/architecture.png)
 
 ## 前置条件
 
